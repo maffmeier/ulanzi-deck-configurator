@@ -368,7 +368,7 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 ```
 
 
-### github.com/ebitengine/purego v0.11.2
+### github.com/ebitengine/purego v0.11.3
 
 ```text
                                  Apache License
@@ -1081,7 +1081,7 @@ CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ```
 
 
-### golang.org/x/image v0.47.0
+### golang.org/x/image v0.48.0
 
 ```text
 Copyright 2009 The Go Authors.
@@ -1147,7 +1147,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
 
-### golang.org/x/sys v0.49.0
+### golang.org/x/sys v0.50.0
 
 ```text
 Copyright 2009 The Go Authors.
@@ -1180,7 +1180,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```
 
 
-### golang.org/x/text v0.43.0
+### golang.org/x/text v0.44.0
 
 ```text
 Copyright 2009 The Go Authors.
