@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	fyne.io/systray v1.12.2
 	github.com/apognu/gocal v0.9.1
-	github.com/coder/websocket v1.8.15
+	github.com/coder/websocket v1.8.17
 	github.com/ebitengine/purego v0.11.3
 	github.com/fogleman/gg v1.3.0
 	github.com/godbus/dbus/v5 v5.2.4
